@@ -1,0 +1,9 @@
+# lista7-405 · calcula · limite: 1000
+# entrada (λ = vacia), resultado esperado en JFLAP y contenido final de la cinta
++             acepta      λ
+1+            acepta      1
++1            acepta      1
+11+111        acepta      11111
+111+11        acepta      11111
+11            rechaza     11
+1+1+1         rechaza     111+1

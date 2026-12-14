@@ -1,0 +1,12 @@
+# lista7-406 · reconoce · limite: 1000
+# entrada (λ = vacia), resultado esperado en JFLAP y contenido final de la cinta
+λ             acepta      -
+()            acepta      -
+(())          acepta      -
+()()          acepta      -
+()((()))      acepta      -
+(             rechaza     -
+)             rechaza     -
+)(            rechaza     -
+(()           rechaza     -
+())()         rechaza     -

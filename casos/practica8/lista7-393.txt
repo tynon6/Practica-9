@@ -1,0 +1,13 @@
+# lista7-393 · reconoce · limite: 1000
+# entrada (λ = vacia), resultado esperado en JFLAP y contenido final de la cinta
+λ             acepta      -
+01            acepta      -
+10            acepta      -
+0011          acepta      -
+0110          acepta      -
+101010        acepta      -
+0             rechaza     -
+1             rechaza     -
+00            rechaza     -
+011           rechaza     -
+1110          rechaza     -

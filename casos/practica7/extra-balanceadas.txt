@@ -1,0 +1,13 @@
+# extra-balanceadas · cadenas para comparar los modelos
+# criterio: pila vacia
+# cadena (λ = vacia) y resultado esperado en JFLAP
+λ           acepta
+ab          acepta
+aabb        acepta
+abab        acepta
+aababb      acepta
+a           rechaza
+b           rechaza
+ba          rechaza
+aab         rechaza
+abba        rechaza

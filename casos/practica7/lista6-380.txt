@@ -1,0 +1,19 @@
+# lista6-380 · cadenas para comparar los modelos
+# gramatica: Multiple Brute Force Parse en JFLAP
+# cadena (λ = vacia) y resultado esperado en JFLAP
+11          acepta
+110         acepta
+111         acepta
+0001        acepta
+0101        acepta
+1100        acepta
+10001       acepta
+11110       acepta
+λ           rechaza
+0           rechaza
+1           rechaza
+01          rechaza
+10          rechaza
+000         rechaza
+1001        rechaza
+1101        rechaza

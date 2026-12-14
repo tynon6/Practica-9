@@ -1,0 +1,14 @@
+# lista7-408 · reconoce · limite: 1000
+# entrada (λ = vacia), resultado esperado en JFLAP y contenido final de la cinta 2
+b             acepta      -
+aba           acepta      -
+aabaa         acepta      -
+aaabaaa       acepta      -
+aaaabaaaa     acepta      -
+λ             rechaza     -
+a             rechaza     -
+ab            rechaza     -
+aab           rechaza     -
+abaa          rechaza     -
+abab          rechaza     -
+bb            rechaza     -

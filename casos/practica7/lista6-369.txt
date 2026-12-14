@@ -1,0 +1,16 @@
+# lista6-369 · cadenas para comparar los modelos
+# criterio: pila vacia
+# cadena (λ = vacia) y resultado esperado en JFLAP
+00          acepta
+11          acepta
+010000      acepta
+101111      acepta
+0111110     acepta
+1000001     acepta
+λ           rechaza
+0           rechaza
+01          rechaza
+10          rechaza
+0000        rechaza
+1111        rechaza
+0110        rechaza

@@ -1,0 +1,3 @@
+# lista7-403 · genera · limite: 250
+# entrada (λ = vacia), resultado esperado en JFLAP y contenido final de la cinta
+λ             inconcluso  ##0#1#00#01#10#11#000#001#001
