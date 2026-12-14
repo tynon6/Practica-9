@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<structure>
+  <type>pda</type>
+  <automaton>
+    <state id="0" name="s">
+      <x>105.0</x>
+      <y>237.2</y>
+      <initial />
+    </state>
+    <state id="1" name="A">
+      <x>330.0</x>
+      <y>237.2</y>
+    </state>
+    <state id="2" name="B">
+      <x>555.0</x>
+      <y>91.0</y>
+    </state>
+    <state id="3" name="n0">
+      <x>555.0</x>
+      <y>188.5</y>
+    </state>
+    <state id="4" name="n1">
+      <x>555.0</x>
+      <y>286.0</y>
+    </state>
+    <state id="5" name="f">
+      <x>555.0</x>
+      <y>383.5</y>
+      <final />
+    </state>
+    <transition>
+      <from>0</from>
+      <to>1</to>
+      <read />
+      <pop>Z</pop>
+      <push>XZ</push>
+    </transition>
+    <transition>
+      <from>1</from>
+      <to>3</to>
+      <read>0</read>
+      <pop>X</pop>
+      <push>M0</push>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>1</to>
+      <read />
+      <pop>M</pop>
+      <push />
+    </transition>
+    <transition>
+      <from>1</from>
+      <to>4</to>
+      <read>1</read>
+      <pop>X</pop>
+      <push>M1</push>
+    </transition>
+    <transition>
+      <from>4</from>
+      <to>1</to>
+      <read />
+      <pop>M</pop>
+      <push />
+    </transition>
+    <transition>
+      <from>1</from>
+      <to>1</to>
+      <read>0</read>
+      <pop>1</pop>
+      <push />
+    </transition>
+    <transition>
+      <from>1</from>
+      <to>2</to>
+      <read>1</read>
+      <pop>0</pop>
+      <push>00</push>
+    </transition>
+    <transition>
+      <from>1</from>
+      <to>2</to>
+      <read>0</read>
+      <pop>1</pop>
+      <push />
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>2</to>
+      <read>0</read>
+      <pop>0</pop>
+      <push />
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>2</to>
+      <read>1</read>
+      <pop>1</pop>
+      <push />
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>1</to>
+      <read>0</read>
+      <pop>1</pop>
+      <push>10</push>
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>1</to>
+      <read>1</read>
+      <pop>0</pop>
+      <push>01</push>
+    </transition>
+    <transition>
+      <from>1</from>
+      <to>5</to>
+      <read />
+      <pop>Z</pop>
+      <push />
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>5</to>
+      <read />
+      <pop>Z</pop>
+      <push />
+    </transition>
+  </automaton>
+</structure>

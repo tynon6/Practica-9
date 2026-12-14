@@ -1,0 +1,24 @@
+// Acepta a^n b^n c^n con n >= 0.
+estados: q0, q1, q2, q3, q4, q5
+entrada: a, b, c
+cinta: a, b, c, X, Y, Z, B
+blanco: B
+inicial: q0
+aceptacion: q5
+q0, a > q1, X, R
+q0, Y > q4, Y, R
+q0, B > q5, B, R
+q1, a > q1, a, R
+q1, Y > q1, Y, R
+q1, b > q2, Y, R
+q2, b > q2, b, R
+q2, Z > q2, Z, R
+q2, c > q3, Z, L
+q3, a > q3, a, L
+q3, b > q3, b, L
+q3, Y > q3, Y, L
+q3, Z > q3, Z, L
+q3, X > q0, X, R
+q4, Y > q4, Y, R
+q4, Z > q4, Z, R
+q4, B > q5, B, R

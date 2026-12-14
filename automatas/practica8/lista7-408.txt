@@ -1,0 +1,12 @@
+// Acepta a^i b a^i con dos cintas.
+estados: s0, s1, qf
+entrada: a, b
+cinta: a, b, B
+blanco: B
+inicial: s0
+aceptacion: qf
+cintas: 2
+s0, a B > s0, a a, R R
+s0, b B > s1, b B, R L
+s1, a a > s1, a a, R L
+s1, B B > qf, B B, S S

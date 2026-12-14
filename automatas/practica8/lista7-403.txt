@@ -1,0 +1,55 @@
+// Genera todas las cadenas binarias por longitud y en orden lexicografico, separadas por #; nunca se detiene.
+estados: h0, h1, c3, c4, c5, c6, c7, c8, c9, c10, c11, c12, c13, c14, c15
+entrada: 
+cinta: 0, 1, x, y, #, B
+blanco: B
+inicial: h0
+aceptacion: 
+h0, B > h1, #, R
+h1, B > c3, #, L
+c3, 0 > c3, 0, L
+c3, 1 > c3, 1, L
+c3, # > c4, #, R
+c4, x > c4, x, R
+c4, y > c4, y, R
+c4, 0 > c5, x, R
+c4, 1 > c6, y, R
+c4, # > c7, #, L
+c5, 0 > c5, 0, R
+c5, 1 > c5, 1, R
+c5, x > c5, x, R
+c5, y > c5, y, R
+c5, # > c5, #, R
+c5, B > c8, 0, L
+c6, 0 > c6, 0, R
+c6, 1 > c6, 1, R
+c6, x > c6, x, R
+c6, y > c6, y, R
+c6, # > c6, #, R
+c6, B > c8, 1, L
+c8, 0 > c8, 0, L
+c8, 1 > c8, 1, L
+c8, # > c9, #, L
+c9, 0 > c9, 0, L
+c9, 1 > c9, 1, L
+c9, x > c4, x, R
+c9, y > c4, y, R
+c7, x > c10, 0, L
+c7, y > c10, 1, L
+c7, # > c11, #, R
+c10, x > c10, 0, L
+c10, y > c10, 1, L
+c10, # > c11, #, R
+c11, 0 > c11, 0, R
+c11, 1 > c11, 1, R
+c11, # > c11, #, R
+c11, B > c12, B, L
+c12, 1 > c12, 0, L
+c12, 0 > c13, 1, R
+c12, # > c14, #, R
+c13, 0 > c13, 0, R
+c13, 1 > c13, 1, R
+c13, B > c3, #, L
+c14, 0 > c14, 0, R
+c14, B > c15, 0, R
+c15, B > c3, #, L

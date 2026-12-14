@@ -1,0 +1,23 @@
+// Palindromos sobre {a, b}: borra el primer simbolo, lo busca al final y lo borra si coincide.
+estados: q0, q1, q2, q3, q4, q5, q6
+entrada: a, b
+cinta: B, a, b
+blanco: B
+inicial: q0
+aceptacion: q6
+q0, a > q1, B, R
+q0, b > q4, B, R
+q0, B > q6, B, R
+q1, a > q1, a, R
+q1, b > q1, b, R
+q1, B > q2, B, L
+q2, a > q3, B, L
+q2, B > q6, B, R
+q3, a > q3, a, L
+q3, b > q3, b, L
+q3, B > q0, B, R
+q4, a > q4, a, R
+q4, b > q4, b, R
+q4, B > q5, B, L
+q5, b > q3, B, L
+q5, B > q6, B, R

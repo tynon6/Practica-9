@@ -1,0 +1,13 @@
+// Maquina dada en la Lista 7 (quintuplas); q2 se toma como estado de aceptacion.
+estados: q0, q1, q2
+entrada: 0, 1
+cinta: 0, 1, B
+blanco: B
+inicial: q0
+aceptacion: q2
+q0, 0 > q0, 0, R
+q0, 1 > q1, 0, R
+q0, B > q2, B, R
+q1, 0 > q1, 0, R
+q1, 1 > q0, 1, R
+q1, B > q2, B, R

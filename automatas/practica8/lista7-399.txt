@@ -1,0 +1,34 @@
+// Convierte n en unario (1^n) a binario.
+estados: q0, q1, q2, q3, q4, q5, q6, q7, q8, q9, q10, q11
+entrada: 1
+cinta: 0, 1, #, X, B
+blanco: B
+inicial: q0
+aceptacion: q11
+q0, B > q11, 0, L
+q0, 1 > q1, 1, L
+q1, B > q2, #, L
+q2, B > q3, 0, R
+q3, 0 > q3, 0, R
+q3, 1 > q3, 1, R
+q3, # > q3, #, R
+q3, X > q3, X, R
+q3, B > q4, B, L
+q4, X > q4, X, L
+q4, 1 > q5, X, L
+q4, # > q7, B, R
+q5, 1 > q5, 1, L
+q5, # > q6, #, L
+q6, 0 > q3, 1, R
+q6, 1 > q6, 0, L
+q6, B > q3, 1, R
+q7, X > q7, B, R
+q7, B > q8, B, L
+q8, B > q8, B, L
+q8, 0 > q9, 0, L
+q8, 1 > q9, 1, L
+q9, 0 > q9, 0, L
+q9, 1 > q9, 1, L
+q9, B > q10, B, R
+q10, 0 > q11, 0, L
+q10, 1 > q11, 1, L

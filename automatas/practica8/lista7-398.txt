@@ -1,0 +1,39 @@
+// Transforma w en w w' (w' es w al reves).
+estados: q0, q1, q2, q3, q5, q6, q7
+entrada: 0, 1
+cinta: 0, 1, X, Y, a, b, B
+blanco: B
+inicial: q0
+aceptacion: q7
+q0, 0 > q0, 0, R
+q0, 1 > q0, 1, R
+q0, B > q1, B, L
+q1, X > q1, X, L
+q1, Y > q1, Y, L
+q1, a > q1, a, L
+q1, b > q1, b, L
+q1, 0 > q2, X, R
+q1, 1 > q3, Y, R
+q1, B > q5, B, R
+q2, 0 > q2, 0, R
+q2, 1 > q2, 1, R
+q2, X > q2, X, R
+q2, Y > q2, Y, R
+q2, a > q2, a, R
+q2, b > q2, b, R
+q2, B > q1, a, L
+q3, 0 > q3, 0, R
+q3, 1 > q3, 1, R
+q3, X > q3, X, R
+q3, Y > q3, Y, R
+q3, a > q3, a, R
+q3, b > q3, b, R
+q3, B > q1, b, L
+q5, X > q5, 0, R
+q5, Y > q5, 1, R
+q5, a > q5, 0, R
+q5, b > q5, 1, R
+q5, B > q6, B, L
+q6, 0 > q6, 0, L
+q6, 1 > q6, 1, L
+q6, B > q7, B, R

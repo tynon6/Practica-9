@@ -1,0 +1,42 @@
+// Calcula w^R para w en {a, b}*.
+estados: q0, q1, q2, q3, q4, q5, q6, q7, q9, q8
+entrada: a, b
+cinta: a, b, #, *, x, y, B
+blanco: B
+inicial: q0
+aceptacion: q8
+q0, a > q1, a, L
+q0, b > q1, b, L
+q0, B > q1, B, L
+q1, B > q2, #, R
+q2, a > q2, a, R
+q2, b > q2, b, R
+q2, B > q3, B, L
+q3, x > q3, x, L
+q3, y > q3, y, L
+q3, * > q3, *, L
+q3, a > q4, *, R
+q3, b > q5, *, R
+q3, # > q6, B, R
+q4, a > q4, a, R
+q4, b > q4, b, R
+q4, * > q4, *, R
+q4, x > q4, x, R
+q4, y > q4, y, R
+q4, B > q3, x, L
+q5, a > q5, a, R
+q5, b > q5, b, R
+q5, * > q5, *, R
+q5, x > q5, x, R
+q5, y > q5, y, R
+q5, B > q3, y, L
+q6, * > q6, B, R
+q6, x > q7, a, R
+q6, y > q7, b, R
+q6, B > q8, B, R
+q7, x > q7, a, R
+q7, y > q7, b, R
+q7, B > q9, B, L
+q9, a > q9, a, L
+q9, b > q9, b, L
+q9, B > q8, B, R

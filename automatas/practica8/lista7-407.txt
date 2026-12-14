@@ -1,0 +1,24 @@
+// Multiplica en unario con dos cintas: 1^m*1^n deja 1^(mn) en la cinta 2; rechaza entradas mal formadas.
+estados: m0, m1, m2, p0, p1, p2, p3, qf
+entrada: 1, *
+cinta: 1, *, X, B
+blanco: B
+inicial: m0
+aceptacion: qf
+cintas: 2
+m0, 1 B > m0, 1 B, R S
+m0, * B > m1, * B, R S
+m1, 1 B > m1, 1 B, R S
+m1, B B > m2, B B, L S
+m2, 1 B > m2, 1 B, L S
+m2, * B > m2, * B, L S
+m2, B B > p0, B B, R S
+p0, 1 B > p1, X B, R S
+p0, * B > qf, * B, S S
+p1, 1 B > p1, 1 B, R S
+p1, * B > p2, * B, R S
+p2, 1 B > p2, 1 1, R R
+p2, B B > p3, B B, L S
+p3, 1 B > p3, 1 B, L S
+p3, * B > p3, * B, L S
+p3, X B > p0, X B, R S

@@ -1,0 +1,34 @@
+// Genera aa#aaaa#aaaaaa#... (a^{2i}, i >= 1); nunca se detiene.
+estados: g0, g1, g2, g3, g4, g5, g6, g6b, g7, g8, g9, g10, g11, g12
+entrada: 
+cinta: a, x, #, B
+blanco: B
+inicial: g0
+aceptacion: 
+g0, B > g1, a, R
+g1, B > g2, a, R
+g2, B > g3, #, L
+g3, a > g3, a, L
+g3, B > g4, B, R
+g4, x > g4, x, R
+g4, a > g5, x, R
+g4, # > g7, #, R
+g5, a > g5, a, R
+g5, x > g5, x, R
+g5, # > g5, #, R
+g5, B > g6, a, L
+g6, a > g6, a, L
+g6, # > g6b, #, L
+g6b, a > g6b, a, L
+g6b, x > g4, x, R
+g7, a > g7, a, R
+g7, B > g8, a, R
+g8, B > g9, a, R
+g9, B > g10, #, L
+g10, a > g10, a, L
+g10, # > g11, #, L
+g11, x > g11, a, L
+g11, # > g12, #, R
+g11, B > g12, B, R
+g12, a > g12, a, R
+g12, # > g4, #, R

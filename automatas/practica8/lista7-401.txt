@@ -1,0 +1,14 @@
+// Calcula n mod 3 para n en unario; deja 0, 1 o 2 en la cinta.
+estados: r0, r1, r2, q3, q4
+entrada: 1
+cinta: 0, 1, 2, B
+blanco: B
+inicial: r0
+aceptacion: q4
+r0, 1 > r1, B, R
+r1, 1 > r2, B, R
+r2, 1 > r0, B, R
+r0, B > q3, 0, R
+r1, B > q3, 1, R
+r2, B > q3, 2, R
+q3, B > q4, B, L

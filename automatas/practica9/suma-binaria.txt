@@ -1,0 +1,32 @@
+// Suma binaria x+y: valida el formato y despues resta 1 a y y suma 1 a x hasta que y = 0.
+estados: q0, q1, q2, q3, q4, q5, q6, q7, q8, q9
+entrada: 0, 1, +
+cinta: B, 0, 1, +
+blanco: B
+inicial: q0
+aceptacion: q9
+q0, 0 > q1, 0, R
+q0, 1 > q1, 1, R
+q1, 0 > q1, 0, R
+q1, 1 > q1, 1, R
+q1, + > q2, +, R
+q2, 0 > q3, 0, R
+q2, 1 > q3, 1, R
+q3, 0 > q3, 0, R
+q3, 1 > q3, 1, R
+q3, B > q4, B, L
+q4, 0 > q4, 1, L
+q4, 1 > q5, 0, L
+q4, + > q8, B, R
+q5, 0 > q5, 0, L
+q5, 1 > q5, 1, L
+q5, + > q6, +, L
+q6, 1 > q6, 0, L
+q6, 0 > q7, 1, R
+q6, B > q7, 1, R
+q7, 0 > q7, 0, R
+q7, 1 > q7, 1, R
+q7, + > q7, +, R
+q7, B > q4, B, L
+q8, 1 > q8, B, R
+q8, B > q9, B, L

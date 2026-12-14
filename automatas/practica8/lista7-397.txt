@@ -1,0 +1,28 @@
+// Calcula n + 11 (n + 3) en binario sumando 1 tres veces.
+estados: q0, s1, r1, s2, r2, s3, q4, q5
+entrada: 0, 1
+cinta: 0, 1, B
+blanco: B
+inicial: q0
+aceptacion: q5
+q0, 0 > q0, 0, R
+q0, 1 > q0, 1, R
+q0, B > s1, B, L
+s1, 0 > r1, 1, R
+s1, 1 > s1, 0, L
+s1, B > r1, 1, R
+r1, 0 > r1, 0, R
+r1, 1 > r1, 1, R
+r1, B > s2, B, L
+s2, 0 > r2, 1, R
+s2, 1 > s2, 0, L
+s2, B > r2, 1, R
+r2, 0 > r2, 0, R
+r2, 1 > r2, 1, R
+r2, B > s3, B, L
+s3, 0 > q4, 1, L
+s3, 1 > s3, 0, L
+s3, B > q4, 1, L
+q4, 0 > q4, 0, L
+q4, 1 > q4, 1, L
+q4, B > q5, B, R
