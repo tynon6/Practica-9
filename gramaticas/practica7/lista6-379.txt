@@ -1,0 +1,3 @@
+# Lista 6, reactivo 379
+S -> aEE
+E -> aE | bE | a

@@ -1,0 +1,4 @@
+# Lista 6, reactivo 380
+S -> E1 | S0 | 1S0
+E -> 0F0 | 1E | 1
+F -> 1 | 0 | SE

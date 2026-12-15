@@ -1,0 +1,4 @@
+# Lista 6, reactivo 377 (gramatica en Forma Normal de Greibach)
+S ::= a S B | b A | b | d
+A ::= b A | b
+B ::= c

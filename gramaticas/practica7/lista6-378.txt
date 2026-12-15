@@ -1,0 +1,3 @@
+# Lista 6, reactivo 378
+S -> 0S1 | E
+E -> 1E0 | S | λ
